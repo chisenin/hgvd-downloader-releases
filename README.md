@@ -9,11 +9,10 @@
 
 到 [Releases](https://github.com/chisenin/hgvd-downloader-releases/releases) 取最新版：
 
-- **推荐** `hgvd-downloader-v*-win-x64.zip`（目录版，约 54 MB）—— **先「全部解压」**，再双击里面的 exe。
-- 备选 `hgvd-downloader-v*.exe`（单文件，约 58 MB）—— 就一个文件，首次启动慢几秒。
+- `hgvd-downloader-v*-win-x64.zip`（目录版，约 54 MB）—— **先「全部解压」**，再双击里面的 exe。
 
-两种形态功能完全一样：.NET 运行时和 ffmpeg / ffprobe 都打包在内，**不需要另装任何东西**。
-首次启动会把内置 ffmpeg 解压到 `%LOCALAPPDATA%\hgvd-downloader\runtime\`，之后再开秒起。
+这是唯一的发行形态：.NET 运行时和 ffmpeg / ffprobe 都打包在内，**不需要另装任何东西**，
+启动快、文件可单独替换。2026-12-02 起不再提供单文件 exe。
 
 系统要求：Windows 10 / 11，64 位。
 
